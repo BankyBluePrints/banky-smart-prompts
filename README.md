@@ -19,13 +19,18 @@ Read the [prompting and safety guide](PROMPTING_GUIDE.md) before using the promp
 | Category | Examples |
 | --- | --- |
 | [AI and general tasks](prompts/ai-tools/) | Explain, summarize, compare, structure, and troubleshoot |
-| [Git and DevOps](prompts/devops-tools/git/) | Git reference, GitLab MR analysis, and pipeline inspection |
+| [AI coding agents](prompts/ai-tools/coding-agents/) | Task briefs, repository instructions, and reviewing agent changes |
+| [Git and DevOps](prompts/devops-tools/git/) | Git reference, GitHub pull requests and Actions, GitLab MR analysis, and pipeline inspection |
 | [Documentation](prompts/documentation/) | Confluence-ready documents and CSV generation |
 | [Programming](prompts/programming/) | Practical code-generation prompts |
 | [Productivity](prompts/productivity/) | Turn rough ideas into actionable plans |
 
 ## Featured prompts
 
+- [Write an agent task brief](prompts/ai-tools/coding-agents/write-agent-task-brief.md)
+- [Review changes made by an AI coding agent](prompts/ai-tools/coding-agents/review-agent-changes.md)
+- [Review a GitHub pull request](prompts/devops-tools/git/github/pull-request/review-pull-request.md)
+- [Audit workflows for GitHub Actions minutes](prompts/devops-tools/git/github/actions/audit-actions-minutes.md)
 - [Extract GitLab merge request insights](prompts/devops-tools/git/gitlab/merge-request/extract-mr-insights.md)
 - [Debug a GitLab pipeline](prompts/devops-tools/git/gitlab/pipeline-analysis/debug-pipeline.md)
 - [Explain a GitLab CI configuration](prompts/devops-tools/git/gitlab/pipeline-analysis/explain-gitlab-ci.md)
@@ -50,7 +55,7 @@ The [`examples/`](examples/) directory shows how placeholders can be filled with
 
 ## Repository boundaries
 
-This repository contains **prompts and reference material**, not autonomous agents or agent skills. Executable tools, permissions, orchestration, and lifecycle behavior belong in the owning application or agent project.
+This repository contains **prompts and reference material**, not autonomous agents or agent skills. The coding-agent prompts help you brief and review agents; they are not agents themselves. Executable tools, permissions, orchestration, and lifecycle behavior belong in the owning application or agent project.
 
 ## Responsible use
 

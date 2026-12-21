@@ -9,11 +9,11 @@ The [`git-basics/`](git-basics/) section contains concise command references for
 - history inspection;
 - remotes and fetching;
 - tagging;
-- restore, reset, and stash.
+- restore, stash, reset, and revert.
 
 Review command targets with `git status` and `git diff` before operations that rewrite history or discard work.
 
 ## Platform-specific prompts
 
-- [`github/`](github/) — GitHub-specific prompts and references when available.
+- [`github/`](github/) — pull request review, Actions debugging, and Actions minutes audits.
 - [`gitlab/`](gitlab/) — merge request and pipeline-analysis prompts.
